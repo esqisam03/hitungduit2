@@ -11,7 +11,7 @@ KAT_MASUK = ["Gaji", "Bonus", "Usaha", "Hadiah", "Lainnya"]
 REKENING = ["BCA", "Mandiri", "DANA", "GoPay", "OVO"]
 KE_REKENING = ["BCA", "Mandiri", "DANA", "GoPay", "OVO"]
 
-st.set_page_config(page_title="Rasik maul mirip monyet", page_icon="💰", layout="centered")
+st.set_page_config(page_title="Htung Duit", page_icon="💰", layout="centered")
 
 
 def db():
@@ -60,7 +60,7 @@ def akun(uid):
 
 # ---------- Login ----------
 def halaman_login():
-    st.title("💰 Hitung Duit")
+    st.title("💰 rasik maul mirip monyet")
     t1, t2 = st.tabs(["Masuk", "Daftar"])
     with t1, st.form("login"):
         u = st.text_input("Username")
