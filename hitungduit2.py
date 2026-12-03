@@ -8,8 +8,8 @@ import streamlit as st
 DB = os.environ.get("HITUNG_DUIT_DB", "hitung_duit.db")
 KAT_KELUAR = ["Makan", "Transport", "Belanja", "Tagihan", "Kesehatan", "Hiburan", "Pendidikan", "Lainnya"]
 KAT_MASUK = ["Gaji", "Bonus", "Usaha", "Hadiah", "Lainnya"]
-REKENING = ["BCA", "Mandiri", "DANA", "GoPay", "OVO"]
-KE_REKENING = ["BCA", "Mandiri", "DANA", "GoPay", "OVO"]
+REKENING = ["BCA", "Mandiri", "Seabank", "GoPay", "ShopeePay"]
+KE_REKENING = ["BCA", "Mandiri", "Seabank", "GoPay", "ShopeePay"]
 
 st.set_page_config(page_title="Htung Duit", page_icon="💰", layout="centered")
 
