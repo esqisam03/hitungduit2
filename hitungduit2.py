@@ -11,7 +11,7 @@ KAT_MASUK = ["Gaji", "Bonus", "Usaha", "Hadiah", "Lainnya"]
 REKENING = ["BCA", "Mandiri", "DANA", "GoPay", "OVO"]
 KE_REKENING = ["BCA", "Mandiri", "DANA", "GoPay", "OVO"]
 
-st.set_page_config(page_title="Hitung Duit", page_icon="💰", layout="centered")
+st.set_page_config(page_title="Rasik maul mirip monyet", page_icon="💰", layout="centered")
 
 
 def db():
