@@ -60,7 +60,7 @@ def akun(uid):
 
 # ---------- Login ----------
 def halaman_login():
-    st.title("💰 rasik maul mirip monyet")
+    st.title("💰 Hitung Duit")
     t1, t2 = st.tabs(["Masuk", "Daftar"])
     with t1, st.form("login"):
         u = st.text_input("Username")
